@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"
+	
+			name="description"
+			content="Encontre as melhores ofertas em eletrônicos, periféricos e muito mais. Compre com os melhores preços!" />
+		<meta
+			name="keywords"
+			content="e-commerce, eletrônicos, ofertas, compras online" />
+		<meta
+			name="author"
+			content="E-commerce" />
+
+		<!-- Open Graph / Facebook -->
+		<meta
+			property="og:type"
+			content="website" />
+		<meta
+			property="og:title"
+			content="E-commerce - As Melhores Ofertas em Tecnologia" />
+		<meta
+			property="og:description"
+			content="Encontre as melhores ofertas em eletrônicos, periféricos e muito mais" />
+
+		<title>Rastreamento de Pedido</title>
+
+		<!-- Fonts -->
+		<link
+			rel="preconnect"
+			href="https://fonts.googleapis.com" />
+		<link
+			rel="preconnect"
+			href="https://fonts.gstatic.com"
+			crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet" />
+
+		<!-- Stylesheet -->
+		<link
+			rel="stylesheet"
+			href="../css/main.css" />
+	</head>
+	<body>
+		<!-- Header / Navigation -->
+		<header class="header">
+			<div class="header__container">
+				<!-- Logo -->
+				<a
+					href="index.html"
+					class="header__logo">
+					<svg
+						class="header__logo-icon"
+						viewBox="0 0 40 40"
+						fill="none"
+						xmlns="http://www.w3.org/2000/svg">
+						<rect
+							width="40"
+							height="40"
+							rx="8"
+							fill="currentColor" />
+						<path
+							d="M12 20L18 26L28 14"
+							stroke="white"
+							stroke-width="3"
+							stroke-linecap="round"
+							stroke-linejoin="round" />
+					</svg>
+					<span>TechShop</span>
+				</a>
+
+				<!-- Menu Toggle (Mobile) -->
+				<button
+					class="header__menu-toggle"
+					aria-label="Menu">
+					<span class="header__menu-toggle-bar"></span>
+					<span class="header__menu-toggle-bar"></span>
+					<span class="header__menu-toggle-bar"></span>
+				</button>
+
+				<!-- Navigation -->
+				<nav class="header__nav">
+					<ul class="header__menu">
+						<li class="header__menu-item">
+							<a
+								href="index.html"
+								class="header__menu-link active"
+								>Home</a
+							>
+						</li>
+						<li class="header__menu-item">
+							<a
+								href="products.html"
+								class="header__menu-link"
+								>Produtos</a
+							>
+						</li>
+						<li class="header__menu-item">
+							<a
+								href="#ofertas"
+								class="header__menu-link"
+								>Ofertas</a
+							>
+						</li>
+						<li class="header__menu-item">
+							<a
+								href="#contato"
+								class="header__menu-link"
+								>Contato</a
+							>
+						</li>
+					</ul>
+
+					<!-- Actions -->
+					<div class="header__actions">
+						<button
+							class="header__icon-btn"
+							data-login-btn
+							aria-label="Login">
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								width="24"
+								height="24"
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round">
+								<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+								<circle
+									cx="12"
+									cy="7"
+									r="4"></circle>
+							</svg>
+						</button>
+						<button
+							class="header__icon-btn"
+							data-cart-btn
+							aria-label="Carrinho">
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								width="24"
+								height="24"
+								viewBox="0 0 24 24"
+								fill="none"
+								stroke="currentColor"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round">
+								<circle
+									cx="9"
+									cy="21"
+									r="1"></circle>
+								<circle
+									cx="20"
+									cy="21"
+									r="1"></circle>
+								<path
+									d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+							</svg>
+							<span class="header__cart-badge">0</span>
+						</button>
+					</div>
+				</nav>
+
+				<!-- Overlay for mobile menu -->
+				<div class="header__overlay"></div>
+			</div>
+		</header>
+    
+</head>
+<body>
+    <main class="tracking-page">
+        <section class="tracking-container">
+            <h1>Rastreamento de Pedido</h1>
+            <p>
+                Digite o código do seu pedido para acompanhar o status de entrega
+            </p>
+            <form  class="tracking-form">
+                <div class="form-group">
+                    <label for="order-code">
+                        <h4>Código do pedido</h4>
+                    </label>
+                    <input type="text"
+                    id="order-code"
+                    name="order-code"
+                    placeholder="Ex: BR123456789"
+                    >
+
+                </div>
+                <button class="btn btn-primary">
+                    Rastrear
+                </button>
+
+            </form>
+            <div  class="tracking-result">
+                <h2>Status do Pedido</h2>
+                <p>
+                    Seu pedido está em trânsito e chegará nos próximos dias.
+                </p>
+
+            </div>
+
+            <a href="#">
+                Precisa de ajuda? Entre em contato com o suporte 
+            </a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

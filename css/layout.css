@@ -160,3 +160,25 @@
 	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
 	gap: 1.5rem;
 }
+
+.tracking-page > * {
+	padding: 100px 20px;
+}
+
+.tracking-container {
+	max-width: 700px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.tracking-form {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.tracking-result {
+	padding-top: 20px;
+}
